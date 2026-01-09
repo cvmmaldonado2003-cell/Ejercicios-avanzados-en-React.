@@ -1,0 +1,32 @@
+/* Fondo general */
+body {
+  background-color: #f2f2f2;
+}
+
+/* Contenedor principal */
+div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Título */
+h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Texto de cargando */
+p {
+  font-size: 18px;
+  color: #555;
+}
+
+/* Imagen del perro */
+img {
+  width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}

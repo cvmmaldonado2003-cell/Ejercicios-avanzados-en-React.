@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f4f4;
+}
+
+.container {
+  padding: 30px;
+  text-align: center;
+}
+
+.card {
+  width: 320px;
+  margin: 20px auto;
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+.card img {
+  width: 100%;
+  max-width: 220px;
+}
+
+.error {
+  color: red;
+}

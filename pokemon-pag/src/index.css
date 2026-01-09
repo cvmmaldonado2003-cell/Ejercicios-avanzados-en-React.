@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #71c7fc;
+}
+
+.container {
+  min-height: 100vh;
+  padding: 30px;
+  text-align: center;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  margin: 6px 0;
+}
+
+.buttons {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  padding: 8px 16px;
+  cursor: pointer;
+  color: white;
+  background-color: darkgoldenrod;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
